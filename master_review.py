@@ -438,7 +438,7 @@ def review_student(row):
     prompt = generate_prompt(row)
     try:
         response = openai.ChatCompletion.create(
-            model="gpt-5-mini",
+            model="gpt-6.2-sol",
             messages=[
                 {"role": "system", "content": "You are a strict academic reviewer applying all rules equally."},
                 {"role": "user", "content": prompt}
